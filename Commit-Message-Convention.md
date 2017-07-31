@@ -25,7 +25,7 @@ This describes the kind of change that this commit is providing.
 * chore (maintain)
 
 #####`<scope>`
-Scope can be anything specifying place of the commit change. For example **events**, **kafka**, **userModel**, **authorization**, **authentication**, **loginPage**, etc...
+Scope can be anything specifying place of the commit change. For example **events**, **docme**, **userModel**, **authorization**, **authentication**, **loginPage**, etc...
 
 #####`<subject>`
 This is a very short description of the change.
